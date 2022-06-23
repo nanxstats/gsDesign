@@ -2,6 +2,7 @@ pandoc: 2.14.2
 pkgdown: 2.0.4
 pkgdown_sha: ~
 articles:
+  CComponentsOverview: CComponentsOverview.html
   GraphicalMultiplicity: GraphicalMultiplicity.html
   PoissonMixtureModel: PoissonMixtureModel.html
   SurvivalOverview: SurvivalOverview.html
@@ -9,7 +10,7 @@ articles:
   gsSurvBasicExamples: gsSurvBasicExamples.html
   hGraph: hGraph.html
   nNormal: nNormal.html
-last_built: 2022-06-23T16:08Z
+last_built: 2022-06-23T22:42Z
 urls:
   reference: https://keaven.github.io/gsDesign/reference
   article: https://keaven.github.io/gsDesign/articles
