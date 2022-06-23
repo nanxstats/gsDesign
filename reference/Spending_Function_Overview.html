@@ -80,49 +80,61 @@ specification and <code>alpha=0.1</code> for Type II error specification.
 However, this could be set to 1 if, for descriptive purposes, you wish to
 see the proportion of spending as a function of the proportion of sample
 size/information.</p></dd>
+
+
 <dt>t</dt>
 <dd><p>A vector of points with increasing values from 0 to 1, inclusive.
 Values of the proportion of sample size/information for which the spending
 function will be computed.</p></dd>
+
+
 <dt>param</dt>
 <dd><p>A single real value or a vector of real values specifying the
 spending function parameter(s); this must be appropriately matched to the
 spending function specified.</p></dd>
+
+
 <dt>object</dt>
 <dd><p>A spendfn object to be summarized.</p></dd>
+
+
 <dt>...</dt>
 <dd><p>Not currently used.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p><code>spendingFunction</code> and spending functions in general produce an
+    
+
+<p><code>spendingFunction</code> and spending functions in general produce an
 object of type <code>spendfn</code>.</p>
 <dl><dt>name</dt>
 <dd><p>A character string with the name
 of the spending function.</p></dd>
-<dt>param</dt>
+ <dt>param</dt>
 <dd><p>any parameters used for the spending
 function.</p></dd>
-<dt>parname</dt>
+ <dt>parname</dt>
 <dd><p>a character string or strings with the name(s) of
 the parameter(s) in <code>param</code>.</p></dd>
-<dt>sf</dt>
+ <dt>sf</dt>
 <dd><p>the spending function
 specified.</p></dd>
-<dt>spend</dt>
+ <dt>spend</dt>
 <dd><p>a vector of cumulative spending values
 corresponding to the input values in <code>t</code>.</p></dd>
-<dt>bound</dt>
+ <dt>bound</dt>
 <dd><p>this is null
 when returned from the spending function, but is set in <code><a href="gsDesign.html">gsDesign()</a></code> if
 the spending function is called from there.  Contains z-values for bounds of
 a design.</p></dd>
-<dt>prob</dt>
+ <dt>prob</dt>
 <dd><p>this is null when returned from the spending
 function, but is set in <code><a href="gsDesign.html">gsDesign()</a></code> if the spending function is called
 from there.  Contains probabilities of boundary crossing at <code>i</code>-th
 analysis for <code>j</code>-th theta value input to <code><a href="gsDesign.html">gsDesign()</a></code> in
 <code>prob[i,j]</code>.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
@@ -271,7 +283,7 @@ Methods with Applications to Clinical Trials</em>. Boca Raton: Chapman and Hall.
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>

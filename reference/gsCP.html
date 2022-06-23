@@ -204,6 +204,8 @@ however.</p>
     <h2 id="arguments">Arguments<a class="anchor" aria-label="anchor" href="#arguments"></a></h2>
     <dl><dt>x</dt>
 <dd><p>An object of type <code>gsDesign</code> or <code>gsProbability</code></p></dd>
+
+
 <dt>theta</dt>
 <dd><p>a vector with \(\theta\) value(s) at which conditional
 power is to be computed; for <code>gsCP()</code> if <code>NULL</code>, an estimated
@@ -211,64 +213,96 @@ value of \(\theta\) based on the interim test statistic
 (<code>zi/sqrt(x$n.I[i])</code>) as well as at <code>x$theta</code> is computed. For
 <code>gsPosterior</code>, this may be a scalar or an interval; for <code>gsPP</code> and
 <code>gsCP</code>, this must be a scalar.</p></dd>
+
+
 <dt>i</dt>
 <dd><p>analysis at which interim z-value is given; must be from 1 to
 <code>x$k-1</code></p></dd>
+
+
 <dt>zi</dt>
 <dd><p>interim z-value at analysis i (scalar)</p></dd>
+
+
 <dt>r</dt>
 <dd><p>Integer value controlling grid for numerical integration as in
 Jennison and Turnbull (2000); default is 18, range is 1 to 80.  Larger
 values provide larger number of grid points and greater accuracy.  Normally
 <code>r</code> will not be changed by the user.</p></dd>
+
+
 <dt>wgts</dt>
 <dd><p>Weights to be used with grid points in <code>theta</code>. Length can
 be one if weights are equal, otherwise should be the same length as
 <code>theta</code>. Values should be positive, but do not need to sum to 1.</p></dd>
+
+
 <dt>total</dt>
 <dd><p>The default of <code>total=TRUE</code> produces the combined
 probability for all planned analyses after the interim analysis specified in
 <code>i</code>. Otherwise, information on each analysis is provided separately.</p></dd>
+
+
 <dt>j</dt>
 <dd><p>specific analysis for which prediction is being made; must be
 <code>&gt;i</code> and no more than <code>x$k</code></p></dd>
+
+
 <dt>level</dt>
 <dd><p>The level to be used for Bayes credible intervals (which
 approach confidence intervals for vague priors). The default
 <code>level=.95</code> corresponds to a 95% credible interval. <code>level=0</code>
 provides a point estimate rather than an interval.</p></dd>
+
+
 <dt>prior</dt>
 <dd><p>provides a prior distribution in the form produced by
 <code><a href="normalGrid.html">normalGrid</a></code></p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p><code>gsCP()</code> returns an object of the class <code>gsProbability</code>.
+    
+
+<p><code>gsCP()</code> returns an object of the class <code>gsProbability</code>.
 Based on the input design and the interim test statistic, the output
 gsDesign object has bounds for test statistics computed based on solely on
 observations after interim <code>i</code>.  Boundary crossing probabilities are
-computed for the input \(\theta\) values. See manual and examples.
-<code>gsPP()</code> if total==TRUE, returns a real value indicating the predictive
+computed for the input \(\theta\) values. See manual and examples.</p>
+
+
+<p><code>gsPP()</code> if total==TRUE, returns a real value indicating the predictive
 power of the trial conditional on the interim test statistic <code>zi</code> at
 analysis <code>i</code>; otherwise returns vector with predictive power for each
-future planned analysis.
-<code>gsPI()</code> returns an interval (or point estimate if <code>level=0</code>)
+future planned analysis.</p>
+
+
+<p><code>gsPI()</code> returns an interval (or point estimate if <code>level=0</code>)
 indicating 100<code>level</code>% credible interval for the z-statistic at
 analysis <code>j</code> conditional on the z-statistic at analysis <code>i&lt;j</code>.
 The interval does not consider intervending interim analyses. The
 probability estimate is based on the predictive distribution used for
 <code>gsPP()</code> and requires a prior distribution for the group sequential
-parameter <code>theta</code> specified in <code>theta</code> and <code>wgts</code>.
-<code>gsPosterior()</code> returns a posterior distribution containing the the
+parameter <code>theta</code> specified in <code>theta</code> and <code>wgts</code>.</p>
+
+
+<p><code>gsPosterior()</code> returns a posterior distribution containing the the
 vector <code>z</code> input in <code>prior$z</code>, the posterior density in
 <code>density</code>, grid weights for integrating the posterior density as input
 in <code>prior$gridwgts</code> or defaulted to a vector of ones, and the product
-of the output values in <code>density</code> and <code>gridwgts</code> in <code>wgts</code>.
-<code>gsPOS()</code> returns a real value indicating the probability of a positive
-study weighted by the prior distribution input for <code>theta</code>.
-<code>gsCPOS()</code> returns a real value indicating the probability of a
+of the output values in <code>density</code> and <code>gridwgts</code> in <code>wgts</code>.</p>
+
+
+<p><code>gsPOS()</code> returns a real value indicating the probability of a positive
+study weighted by the prior distribution input for <code>theta</code>.</p>
+
+
+<p><code>gsCPOS()</code> returns a real value indicating the probability of a
 positive study weighted by the posterior distribution derived from the
-interim test statistic and the prior distribution input for <code>theta</code>conditional on an interim test statistic.</p>
+interim test statistic and the prior distribution input for <code>theta</code></p>
+
+
+<p>conditional on an interim test statistic.</p>
     </div>
     <div class="section level2">
     <h2 id="note">Note<a class="anchor" aria-label="anchor" href="#note"></a></h2>
@@ -461,7 +495,7 @@ classical group sequential approaches. <em>Biometrics</em>;57:886-891.</p>
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>

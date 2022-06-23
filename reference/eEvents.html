@@ -130,71 +130,97 @@ enrollment rate.</p>
 <dd><p>scalar, vector or matrix of event hazard rates; rows represent
 time periods while columns represent strata; a vector implies a single
 stratum.</p></dd>
+
+
 <dt>eta</dt>
 <dd><p>scalar, vector or matrix of dropout hazard rates; rows represent
 time periods while columns represent strata; if entered as a scalar, rate is
 constant across strata and time periods; if entered as a vector, rates are
 constant across strata.</p></dd>
+
+
 <dt>gamma</dt>
 <dd><p>a scalar, vector or matrix of rates of entry by time period
 (rows) and strata (columns); if entered as a scalar, rate is constant
 across strata and time periods; if entered as a vector, rates are constant
 across strata.</p></dd>
+
+
 <dt>R</dt>
 <dd><p>a scalar or vector of durations of time periods for recruitment
 rates specified in rows of <code>gamma</code>. Length is the same as number of
 rows in <code>gamma</code>. Note that the final enrollment period is extended as
 long as needed.</p></dd>
+
+
 <dt>S</dt>
 <dd><p>a scalar or vector of durations of piecewise constant event rates
 specified in rows of <code>lambda</code>, <code>eta</code> and <code>etaE</code>; this is NULL
 if there is a single event rate per stratum (exponential failure) or length
 of the number of rows in <code>lambda</code> minus 1, otherwise.</p></dd>
+
+
 <dt>T</dt>
 <dd><p>time of analysis; if <code>Tfinal=NULL</code>, this is also the study
 duration.</p></dd>
+
+
 <dt>Tfinal</dt>
 <dd><p>Study duration; if <code>NULL</code>, this will be replaced with
 <code>T</code> on output.</p></dd>
+
+
 <dt>minfup</dt>
 <dd><p>time from end of planned enrollment (<code>sum(R)</code> from output
 value of <code>R</code>) until <code>Tfinal</code>.</p></dd>
+
+
 <dt>digits</dt>
 <dd><p>which controls number of digits for printing.</p></dd>
+
+
 <dt>x</dt>
 <dd><p>an object of class <code>eEvents</code> returned from <code>eEvents()</code>.</p></dd>
+
+
 <dt>...</dt>
 <dd><p>Other arguments that may be passed to the generic print function.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p><code>eEvents()</code> and <code>print.eEvents()</code> return an object of
+    
+
+<p><code>eEvents()</code> and <code>print.eEvents()</code> return an object of
 class <code>eEvents</code> which contains the following items:</p>
 <dl><dt>lambda</dt>
 <dd><p>as
 input; converted to a matrix on output.</p></dd>
-<dt>eta</dt>
+ <dt>eta</dt>
 <dd><p>as input; converted to a
 matrix on output.</p></dd>
-<dt>gamma</dt>
+ <dt>gamma</dt>
 <dd><p>as input.</p></dd>
-<dt>R</dt>
+ <dt>R</dt>
 <dd><p>as input.</p></dd>
-<dt>S</dt>
+ <dt>S</dt>
 <dd><p>as
 input.</p></dd>
-<dt>T</dt>
+ <dt>T</dt>
 <dd><p>as input.</p></dd>
-<dt>Tfinal</dt>
+ <dt>Tfinal</dt>
 <dd><p>planned duration of study.</p></dd>
+
 <dt>minfup</dt>
 <dd><p>as input.</p></dd>
-<dt>d</dt>
+ <dt>d</dt>
 <dd><p>expected number of events.</p></dd>
+
 <dt>n</dt>
 <dd><p>expected sample size.</p></dd>
-<dt>digits</dt>
+ <dt>digits</dt>
 <dd><p>as input.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a></h2>
@@ -266,7 +292,7 @@ Simulation</em>, 8:65-73.</p>
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>

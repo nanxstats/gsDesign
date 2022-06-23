@@ -96,79 +96,107 @@ does not exist.</p>
     <h2 id="arguments">Arguments<a class="anchor" aria-label="anchor" href="#arguments"></a></h2>
     <dl><dt>I</dt>
 <dd><p>Vector containing statistical information planned at each analysis.</p></dd>
+
+
 <dt>trueneg</dt>
 <dd><p>Vector of desired probabilities for crossing upper bound
 assuming mean of 0.</p></dd>
+
+
 <dt>falsepos</dt>
 <dd><p>Vector of desired probabilities for crossing lower bound
 assuming mean of 0.</p></dd>
+
+
 <dt>tol</dt>
 <dd><p>Tolerance for error (scalar; default is 0.000001). Normally this
 will not be changed by the user.  This does not translate directly to number
 of digits of accuracy, so use extra decimal places.</p></dd>
+
+
 <dt>r</dt>
 <dd><p>Single integer value controlling grid for numerical integration as
 in Jennison and Turnbull (2000); default is 18, range is 1 to 80.  Larger
 values provide larger number of grid points and greater accuracy.  Normally
 <code>r</code> will not be changed by the user.</p></dd>
+
+
 <dt>printerr</dt>
 <dd><p>If this scalar argument set to 1, this will print messages
 from underlying C program.  Mainly intended to notify user when an output
 solution does not match input specifications.  This is not intended to stop
 execution as this often occurs when deriving a design in <code>gsDesign</code>
 that uses beta-spending.</p></dd>
+
+
 <dt>theta</dt>
 <dd><p>Scalar containing mean (drift) per unit of statistical
 information.</p></dd>
+
+
 <dt>a</dt>
 <dd><p>Vector containing lower bound that is fixed for use in
 <code>gsBound1</code>.</p></dd>
+
+
 <dt>probhi</dt>
 <dd><p>Vector of desired probabilities for crossing upper bound
 assuming mean of theta.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>Both routines return a list. Common items returned by the two
+    
+
+<p>Both routines return a list. Common items returned by the two
 routines are:</p>
 <dl><dt>k</dt>
 <dd><p>The length of vectors input; a scalar.</p></dd>
+
 <dt>theta</dt>
 <dd><p>As input in <code>gsBound1()</code>; 0 for <code>gsBound()</code>.</p></dd>
+
 <dt>I</dt>
 <dd><p>As input.</p></dd>
-<dt>a</dt>
+ <dt>a</dt>
 <dd><p>For <code>gsbound1</code>, this is as input. For
 <code>gsbound</code> this is the derived lower boundary required to yield the
 input boundary crossing probabilities under the null hypothesis.</p></dd>
+
 <dt>b</dt>
 <dd><p>The derived upper boundary required to yield the input boundary
 crossing probabilities under the null hypothesis.</p></dd>
-<dt>tol</dt>
+ <dt>tol</dt>
 <dd><p>As input.</p></dd>
+
 <dt>r</dt>
 <dd><p>As input.</p></dd>
-<dt>error</dt>
+ <dt>error</dt>
 <dd><p>Error code. 0 if no error; greater than 0
 otherwise.</p></dd>
+
+
 </dl><p><code>gsBound()</code> also returns the following items:</p>
 <dl><dt>rates</dt>
 <dd><p>a list
 containing two items:</p></dd>
-<dt>falsepos</dt>
+ <dt>falsepos</dt>
 <dd><p>vector of upper boundary crossing
 probabilities as input.</p></dd>
-<dt>trueneg</dt>
+ <dt>trueneg</dt>
 <dd><p>vector of lower boundary crossing
 probabilities as input.</p></dd>
+
+
 </dl><p><code>gsBound1()</code> also returns the following items:</p>
 <dl><dt>problo</dt>
 <dd><p>vector of
 lower boundary crossing probabilities; computed using input lower bound and
 derived upper bound.</p></dd>
-<dt>probhi</dt>
+ <dt>probhi</dt>
 <dd><p>vector of upper boundary crossing
 probabilities as input.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="note">Note<a class="anchor" aria-label="anchor" href="#note"></a></h2>
@@ -297,7 +325,7 @@ Methods with Applications to Clinical Trials</em>. Boca Raton: Chapman and Hall.
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>

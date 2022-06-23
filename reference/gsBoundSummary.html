@@ -303,25 +303,37 @@ interest.</p>
     <h2 id="arguments">Arguments<a class="anchor" aria-label="anchor" href="#arguments"></a></h2>
     <dl><dt>object</dt>
 <dd><p>An item of class <code>gsDesign</code> or <code>gsSurv</code></p></dd>
+
+
 <dt>information</dt>
 <dd><p>indicator of whether <code>n.I</code> in <code>object</code>
 represents statistical information rather than sample size or event counts.</p></dd>
+
+
 <dt>timeunit</dt>
 <dd><p>Text string with time units used for time-to-event designs
 created with <code><a href="nSurv.html">gsSurv()</a></code></p></dd>
+
+
 <dt>...</dt>
 <dd><p>This allows many optional arguments that are standard when
 calling <code>plot</code> for <code>gsBValue</code>, <code>gsDelta</code>, <code>gsHR</code>,
 <code>gsRR</code> and <code>gsCPz</code></p></dd>
+
+
 <dt>x</dt>
 <dd><p>An item of class <code>gsDesign</code> or <code>gsSurv</code>, except for
 <code>print.gsBoundSummary()</code> where <code>x</code> is an object created by
 <code>gsBoundSummary()</code> and <code>xprint()</code> which is used with <code>xtable</code>
 (see examples)</p></dd>
+
+
 <dt>deltaname</dt>
 <dd><p>Natural parameter name. If default <code>NULL</code> is used,
 routine will default to <code>"HR"</code> when class is <code>gsSurv</code> or if
 <code>nFixSurv</code> was input when creating <code>x</code> with <code><a href="gsDesign.html">gsDesign()</a></code>.</p></dd>
+
+
 <dt>logdelta</dt>
 <dd><p>Indicates whether natural parameter is the natural logarithm
 of the actual parameter. For example, the relative risk or odds-ratio would
@@ -331,21 +343,33 @@ will be changed to true if <code>x</code> has class <code>gsDesign</code> or if
 <code>nFixSurv&gt;0</code> was input when <code>x</code> was created by <code><a href="gsDesign.html">gsDesign()</a></code>;
 that is, the natural parameter for a time-to-event endpoint will be on the
 logarithmic scale.</p></dd>
+
+
 <dt>Nname</dt>
 <dd><p>This will normally be changed to <code>"N"</code> or, if a
 time-to-event endpoint is used, <code>"Events"</code>. Other immediate possibility
 are <code>"Deaths"</code> or <code>"Information"</code>.</p></dd>
+
+
 <dt>digits</dt>
 <dd><p>Number of digits past the decimal to be printed in the body of
 the table.</p></dd>
+
+
 <dt>ddigits</dt>
 <dd><p>Number of digits past the decimal to be printed for the
 natural parameter delta.</p></dd>
+
+
 <dt>tdigits</dt>
 <dd><p>Number of digits past the decimal point to be shown for
 estimated timing of each analysis.</p></dd>
+
+
 <dt>timename</dt>
 <dd><p>Text string indicating time unit.</p></dd>
+
+
 <dt>prior</dt>
 <dd><p>A prior distribution for the standardized effect size. Must be
 of the format produced by <code><a href="normalGrid.html">normalGrid()</a></code>, but can reflect an arbitrary
@@ -354,6 +378,8 @@ between the null and alternate hypothesis with the variance being equivalent
 to the treatment effect estimate if 1 percent of the sample size for a fixed
 design were sampled. The prior is intended to be relatively uninformative.
 This input will only be applied if <code>POS=TRUE</code> is input.</p></dd>
+
+
 <dt>POS</dt>
 <dd><p>This is an indicator of whether or not probability of success
 (POS) should be estimated at baseline or at each interim based on the prior
@@ -364,62 +390,96 @@ analysis assumes the interim test statistic is an unknown value between the
 futility and efficacy bounds. Based on this, a posterior distribution for
 the standardized parameter is computed and the conditional power of the
 trial is averaged over this posterior distribution.</p></dd>
+
+
 <dt>ratio</dt>
 <dd><p>Sample size ratio assumed for experimental to control treatment
 group sample sizes. This only matters when <code>x</code> for a binomial or
 time-to-event endpoint where <code>gsRR</code> or <code>gsHR</code> are used for
 approximating the treatment effect if a test statistic falls on a study
 bound.</p></dd>
+
+
 <dt>exclude</dt>
 <dd><p>A list of test statistics to be excluded from design boundary
 summary produced; see details or examples for a list of all possible output
 values. A value of <code>NULL</code> produces all available summaries.</p></dd>
+
+
 <dt>r</dt>
 <dd><p>See <code><a href="gsDesign.html">gsDesign</a></code>. This is an integer used to control the
 degree of accuracy of group sequential calculations which will normally not
 be changed.</p></dd>
+
+
 <dt>include.rownames</dt>
 <dd><p>indicator of whether or not to include row names in
 output.</p></dd>
+
+
 <dt>hline.after</dt>
 <dd><p>table lines after which horizontal separation lines
 should be set; default is to put lines between each analysis as well as at
 the top and bottom of the table.</p></dd>
+
+
 <dt>row.names</dt>
 <dd><p>indicator of whether or not to print row names</p></dd>
+
+
 <dt>z</dt>
 <dd><p>A vector of z-statistics</p></dd>
+
+
 <dt>i</dt>
 <dd><p>A vector containing the analysis for each element in <code>z</code>; each
 element must be in 1 to <code>x$k</code>, inclusive</p></dd>
+
+
 <dt>ylab</dt>
 <dd><p>Used when functions are passed to <code>plot.gsDesign</code> to
 establish default y-axis labels</p></dd>
+
+
 <dt>theta</dt>
 <dd><p>A scalar value representing the standardized effect size used
 for conditional power calculations; see <code>gsDesign</code>; if NULL,
 conditional power is computed at the estimated interim treatment effect
 based on <code>z</code></p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p><code>gsBValue()</code>, <code>gsDelta()</code>, <code>gsHR()</code> and
+    
+
+<p><code>gsBValue()</code>, <code>gsDelta()</code>, <code>gsHR()</code> and
 <code>gsCPz()</code> each returns a vector containing the B-values, approximate
 treatment effect (see details), approximate hazard ratio and conditional
 power, respectively, for each value specified by the interim test statistics
-in <code>z</code> at interim analyses specified in <code>i</code>.
-<code>summary</code> returns a text string summarizing the design at a high level.
+in <code>z</code> at interim analyses specified in <code>i</code>.</p>
+
+
+<p><code>summary</code> returns a text string summarizing the design at a high level.
 This may be used with <code>gsBoundSummary</code> for a nicely formatted, concise
-group sequential design description.
-<code>gsBoundSummary</code> returns a table in a data frame providing a variety of
+group sequential design description.</p>
+
+
+<p><code>gsBoundSummary</code> returns a table in a data frame providing a variety of
 boundary characteristics. The tabular format makes formatting particularly
 amenable to place in documents either through direct creation of readable by
 Word (see the <code>rtf</code> package) or to a csv format readable by spreadsheet
-software using <code>write.csv</code>.
-<code>print.gsDesign</code> prints an overall summary a group sequential design.
+software using <code>write.csv</code>.</p>
+
+
+<p><code>print.gsDesign</code> prints an overall summary a group sequential design.
 While the design description is complete, the format is not as `document
-friendly' as <code>gsBoundSummary</code>.
-<code>print.gsBoundSummary</code> is a simple extension of <code>print.data.frame</code>intended for objects created with <code>gsBoundSummary</code>. The only extension
+friendly' as <code>gsBoundSummary</code>.</p>
+
+
+<p><code>print.gsBoundSummary</code> is a simple extension of <code>print.data.frame</code></p>
+
+
+<p>intended for objects created with <code>gsBoundSummary</code>. The only extension
 is to make the default to not print row names. This is probably `not good R
 style' but may be helpful for many lazy R programmers like the author.</p>
     </div>
@@ -656,7 +716,7 @@ Methods with Applications to Clinical Trials</em>. Boca Raton: Chapman and Hall.
 <span class="r-in"><span class="fu">xprint</span><span class="op">(</span><span class="fu">xtable</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/xtable/man/xtable.html" class="external-link">xtable</a></span><span class="op">(</span><span class="fu">gsBoundSummary</span><span class="op">(</span><span class="va">xOR</span>, deltaname <span class="op">=</span> <span class="st">"OR"</span>, logdelta <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span>, </span>
 <span class="r-in">                                          caption <span class="op">=</span> <span class="st">"Table caption."</span><span class="op">)</span><span class="op">)</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> % latex table generated in R 4.2.0 by xtable 1.8-4 package</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> % Tue Jun  7 18:48:02 2022</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> % Thu Jun 23 03:04:54 2022</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> \begin{table}[ht]</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> \centering</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> \begin{tabular}{llrr}</span>
@@ -689,7 +749,7 @@ Methods with Applications to Clinical Trials</em>. Boca Raton: Chapman and Hall.
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>

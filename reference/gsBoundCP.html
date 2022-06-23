@@ -76,6 +76,8 @@ Muller and Schaffer (2001) for background theory.</p>
     <h2 id="arguments">Arguments<a class="anchor" aria-label="anchor" href="#arguments"></a></h2>
     <dl><dt>x</dt>
 <dd><p>An object of type <code>gsDesign</code> or <code>gsProbability</code></p></dd>
+
+
 <dt>theta</dt>
 <dd><p>if <code>"thetahat"</code> and <code>class(x)!="gsDesign"</code>,
 conditional power computations for each boundary value are computed using
@@ -84,21 +86,28 @@ estimated treatment effect assuming a test statistic at that boundary
 <code>zi</code> and interim sample size/statistical information of
 <code>x$n.I[i]</code>). Otherwise, conditional power is computed assuming the
 input scalar value <code>theta</code>.</p></dd>
+
+
 <dt>r</dt>
 <dd><p>Integer value controlling grid for numerical integration as in
 Jennison and Turnbull (2000); default is 18, range is 1 to 80.  Larger
 values provide larger number of grid points and greater accuracy.  Normally
 <code>r</code> will not be changed by the user.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>A list containing two vectors, <code>CPlo</code> and <code>CPhi</code>.</p>
+    
+
+<p>A list containing two vectors, <code>CPlo</code> and <code>CPhi</code>.</p>
 <dl><dt>CPlo</dt>
 <dd><p>A vector of length <code>x$k-1</code> with conditional powers of
 crossing upper bounds given interim test statistics at each lower bound</p></dd>
+
 <dt>CPhi</dt>
 <dd><p>A vector of length <code>x$k-1</code> with conditional powers of
 crossing upper bounds given interim test statistics at each upper bound.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="note">Note<a class="anchor" aria-label="anchor" href="#note"></a></h2>
@@ -191,7 +200,7 @@ classical group sequential approaches. <em>Biometrics</em>;57:886-891.</p>
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>

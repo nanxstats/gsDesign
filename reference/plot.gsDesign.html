@@ -214,6 +214,8 @@ that time. See Proschan, Lan and Wittes (2006).</p>
 <dd><p>Object of class <code>gsDesign</code> for <code>plot.gsDesign()</code> or
 <code>gsProbability</code> for</p>
 <p><code>plot.gsProbability()</code>.</p></dd>
+
+
 <dt>plottype</dt>
 <dd><p>1=boundary plot (default for <code>gsDesign</code>),</p>
 <p>2=power plot (default for <code>gsProbability</code>),</p>
@@ -227,9 +229,13 @@ plot type 1, <code>"power"</code> for plot type 2, <code>"thetahat"</code> for p
 3, <code>"CP"</code> for plot type 4, <code>"sf"</code> for plot type 5, <code>"ASN"</code>,
 <code>"N"</code> or <code>"n"</code> for plot type 6, and <code>"B"</code>, <code>"B-val"</code> or
 <code>"B-value"</code> for plot type 7.</p></dd>
+
+
 <dt>base</dt>
 <dd><p>Default is FALSE, which means ggplot2 graphics are used. If
 true, base graphics are used for plotting.</p></dd>
+
+
 <dt>...</dt>
 <dd><p>This allows many optional arguments that are standard when
 calling <code>plot</code>.</p>
@@ -242,10 +248,13 @@ size at the boundary is to be plotted rather than the approximate natural parame
 <p><code>xval="Default"</code> which is only effective when <code>plottype=2</code> or
 <code>6</code>. Appropriately scaled (reparameterized) values for x-axis for power
 and expected sample size graphs; see details.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>An object of <code>class(x)</code>; in many cases this is the input value
+    
+
+<p>An object of <code>class(x)</code>; in many cases this is the input value
 of <code>x</code>, while in others <code>x$theta</code> is replaced and corresponding
 characteristics computed; see details.</p>
     </div>
@@ -350,7 +359,7 @@ Clinical Trials. A Unified Approach</em>.  New York: Springer.</p>
 </div>
 
 <div class="pkgdown-footer-right">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.3.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.4.</p>
 </div>
 
     </footer></div>
