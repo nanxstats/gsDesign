@@ -1,0 +1,62 @@
+\hypertarget{rprobrej_8c}{}\doxysection{src/rprobrej.c File Reference}
+\label{rprobrej_8c}\index{src/rprobrej.c@{src/rprobrej.c}}
+
+
+A short description of the file.  
+
+
+{\ttfamily \#include \char`\"{}R.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Rmath.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}gs\+Design.\+h\char`\"{}}\newline
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{rprobrej_8c_a118163f26ee76616458e625ce81f85a8}{probrej}} (int $\ast$xnanal, int $\ast$ntheta, double $\ast$xtheta, double $\ast$I, double $\ast$a, double $\ast$b, double $\ast$xproblo, double $\ast$xprobhi, int $\ast$xr)
+\begin{DoxyCompactList}\small\item\em Group sequential boundary crossing probability computation per Jennison \& Turnbull. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A short description of the file. 
+
+\begin{DoxyAuthor}{Author}
+Keaven Anderson \href{mailto:keaven_anderson@merck.com}{\texttt{ keaven\+\_\+anderson@merck.\+com}} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{rprobrej_8c_a118163f26ee76616458e625ce81f85a8}\label{rprobrej_8c_a118163f26ee76616458e625ce81f85a8}} 
+\index{rprobrej.c@{rprobrej.c}!probrej@{probrej}}
+\index{probrej@{probrej}!rprobrej.c@{rprobrej.c}}
+\doxysubsubsection{\texorpdfstring{probrej()}{probrej()}}
+{\footnotesize\ttfamily void probrej (\begin{DoxyParamCaption}\item[{int $\ast$}]{xnanal,  }\item[{int $\ast$}]{ntheta,  }\item[{double $\ast$}]{xtheta,  }\item[{double $\ast$}]{I,  }\item[{double $\ast$}]{a,  }\item[{double $\ast$}]{b,  }\item[{double $\ast$}]{xproblo,  }\item[{double $\ast$}]{xprobhi,  }\item[{int $\ast$}]{xr }\end{DoxyParamCaption})}
+
+
+
+Group sequential boundary crossing probability computation per Jennison \& Turnbull. 
+
+This version uses all pointer arguments so that it can be called from R or S-\/\+P\+L\+US.
+
+
+\begin{DoxyParams}{Parameters}
+{\em xnanal} & \# of possible analyses in the group sequential designs (interims + final). \\
+\hline
+{\em ntheta} & \# of theta values for which boundary crossing probabilities are to be computed. \\
+\hline
+{\em xtheta} & Vector of drift parameters. \\
+\hline
+{\em I} & Statistical information available at each analysis. \\
+\hline
+{\em a} & Lower cutoff points for z statistic at each analysis. \\
+\hline
+{\em b} & Upper cutoff points for z statistic at each analysis. \\
+\hline
+{\em xproblo} & Vector to return probability of rejecting (Z $<$ aj) at j-\/th interim analysis, j = 1, ..., nanal. \\
+\hline
+{\em xprobhi} & Vector to return probability of rejecting (Z $>$ bj) at j-\/th interim analysis, j = 1, ..., nanal. \\
+\hline
+{\em xr} & Determinant of \# of grid points for numerical integration. r=17 will give a max of 201 points which is what they recommend.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Void. 
+\end{DoxyReturn}

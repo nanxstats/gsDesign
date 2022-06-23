@@ -1,0 +1,76 @@
+\hypertarget{gsbound_8c}{}\doxysection{src/gsbound.c File Reference}
+\label{gsbound_8c}\index{src/gsbound.c@{src/gsbound.c}}
+
+
+A short description of the file.  
+
+
+{\ttfamily \#include \char`\"{}R.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Rmath.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}gs\+Design.\+h\char`\"{}}\newline
+\doxysubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{gsbound_8c_ad72dbcf6d0153db1b8d8a58001feed83}\label{gsbound_8c_ad72dbcf6d0153db1b8d8a58001feed83}} 
+\#define {\bfseries D\+E\+B\+UG}~0
+\item 
+\mbox{\Hypertarget{gsbound_8c_ab0fb706c959b8903ff6a2355319d2470}\label{gsbound_8c_ab0fb706c959b8903ff6a2355319d2470}} 
+\#define {\bfseries E\+X\+T\+R\+E\+M\+EZ}~20
+\item 
+\mbox{\Hypertarget{gsbound_8c_a88c180b8abe327953dd306afb7c1d13e}\label{gsbound_8c_a88c180b8abe327953dd306afb7c1d13e}} 
+\#define {\bfseries M\+A\+XR}~83
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{gsbound_8c_a8f9df49d47fd481899690a0375d5f95e}{gsbound}} (int $\ast$xnanal, double $\ast$I, double $\ast$a, double $\ast$b, double $\ast$problo, double $\ast$probhi, double $\ast$xtol, int $\ast$xr, int $\ast$retval, int $\ast$printerr)
+\begin{DoxyCompactList}\small\item\em Group sequential probability computation per Jennison \& Turnbull. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A short description of the file. 
+
+\begin{DoxyAuthor}{Author}
+Keaven Anderson \href{mailto:keaven_anderson@merck.com}{\texttt{ keaven\+\_\+anderson@merck.\+com}} 
+\end{DoxyAuthor}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{gsbound_8c_a8f9df49d47fd481899690a0375d5f95e}\label{gsbound_8c_a8f9df49d47fd481899690a0375d5f95e}} 
+\index{gsbound.c@{gsbound.c}!gsbound@{gsbound}}
+\index{gsbound@{gsbound}!gsbound.c@{gsbound.c}}
+\doxysubsubsection{\texorpdfstring{gsbound()}{gsbound()}}
+{\footnotesize\ttfamily void gsbound (\begin{DoxyParamCaption}\item[{int $\ast$}]{xnanal,  }\item[{double $\ast$}]{I,  }\item[{double $\ast$}]{a,  }\item[{double $\ast$}]{b,  }\item[{double $\ast$}]{problo,  }\item[{double $\ast$}]{probhi,  }\item[{double $\ast$}]{xtol,  }\item[{int $\ast$}]{xr,  }\item[{int $\ast$}]{retval,  }\item[{int $\ast$}]{printerr }\end{DoxyParamCaption})}
+
+
+
+Group sequential probability computation per Jennison \& Turnbull. 
+
+Optional full description of the function, where blank lines start new paragraphs.
+
+
+\begin{DoxyParams}{Parameters}
+{\em xnanal} & \# of possible analyses in the group-\/sequential designs (interims + final). \\
+\hline
+{\em I} & Statistical information available at each analysis. \\
+\hline
+{\em a} & Lower cutoff points for z statistic at each analysis (output). \\
+\hline
+{\em b} & Upper cutoff points for z statistic at each analysis (output). \\
+\hline
+{\em probhi} & Input vector with probability of rejecting (Z $>$ bj) at j-\/th interim analysis, j = 1, ..., nanal. \\
+\hline
+{\em problo} & Input vector with probability of rejecting (Z $<$ aj) at j-\/th interim analysis, j = 1, ..., nanal. \\
+\hline
+{\em xtol} & Relative change between iterations required to stop for \textquotesingle{}convergence\textquotesingle{}. \\
+\hline
+{\em xr} & Determinant of \# of grid points for numerical integration. r=17 will give a max of 201 points which is what they recommend. \\
+\hline
+{\em retval} & Error flag returned; 0 if convergence; 1 indicates error. \\
+\hline
+{\em printerr} & 1 if error messages to be printed -\/ other values suppress printing.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Void. 
+\end{DoxyReturn}
